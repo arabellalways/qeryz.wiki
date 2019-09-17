@@ -1,0 +1,3 @@
+![](http://qeryz.com/ab/img/qeryzblogo.png)
+
+We're all for the small to medium business owners who require the ability to gather insight and customer feedback straight from their website. Founded by Sean Si and Richmond Ibasco, [Qeryz](https://qeryz.com/) is a company with humble beginnings. Based at the heart of Manila, the Qeryz team works an almost 24/7 shift to enable you to go beyond Google Analytics.
